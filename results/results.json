@@ -1,0 +1,194 @@
+[
+ {
+  "bench": "iccad2",
+  "seed": 0,
+  "model": "logistic_regression",
+  "recall": 0.9236947791164659,
+  "false_alarm": 0.004189064845755242,
+  "avg_precision": 0.917806767930581
+ },
+ {
+  "bench": "iccad2",
+  "seed": 0,
+  "model": "cnn_plain",
+  "recall": 0.9779116465863453,
+  "false_alarm": 0.010993268439149596,
+  "avg_precision": 0.9319995698303516
+ },
+ {
+  "bench": "iccad2",
+  "seed": 0,
+  "model": "cnn_weighted",
+  "recall": 0.9759036144578314,
+  "false_alarm": 0.009104557121410237,
+  "avg_precision": 0.9367087226958163
+ },
+ {
+  "bench": "iccad2",
+  "seed": 0,
+  "model": "cnn_weighted_aug",
+  "recall": 0.9759036144578314,
+  "false_alarm": 0.003680565644825415,
+  "avg_precision": 0.9162378310639421
+ },
+ {
+  "bench": "iccad2",
+  "seed": 1,
+  "model": "logistic_regression",
+  "recall": 0.9738955823293173,
+  "false_alarm": 0.019589326359630007,
+  "avg_precision": 0.9067208705173101
+ },
+ {
+  "bench": "iccad2",
+  "seed": 1,
+  "model": "cnn_plain",
+  "recall": 0.963855421686747,
+  "false_alarm": 0.008571843672817086,
+  "avg_precision": 0.9081944901868927
+ },
+ {
+  "bench": "iccad2",
+  "seed": 1,
+  "model": "cnn_weighted",
+  "recall": 0.9397590361445783,
+  "false_alarm": 0.004867063780328345,
+  "avg_precision": 0.9266005046963189
+ },
+ {
+  "bench": "iccad2",
+  "seed": 1,
+  "model": "cnn_weighted_aug",
+  "recall": 0.9879518072289156,
+  "false_alarm": 0.007554845270957431,
+  "avg_precision": 0.9065343028567073
+ },
+ {
+  "bench": "iccad2",
+  "seed": 2,
+  "model": "logistic_regression",
+  "recall": 0.9779116465863453,
+  "false_alarm": 0.01694997336432757,
+  "avg_precision": 0.9173206413267615
+ },
+ {
+  "bench": "iccad2",
+  "seed": 2,
+  "model": "cnn_plain",
+  "recall": 0.9658634538152611,
+  "false_alarm": 0.008426558186837135,
+  "avg_precision": 0.9348876798548384
+ },
+ {
+  "bench": "iccad2",
+  "seed": 2,
+  "model": "cnn_weighted",
+  "recall": 0.9919678714859438,
+  "false_alarm": 0.04557121410237784,
+  "avg_precision": 0.8745717634980451
+ },
+ {
+  "bench": "iccad2",
+  "seed": 2,
+  "model": "cnn_weighted_aug",
+  "recall": 0.9899598393574297,
+  "false_alarm": 0.01670783088769432,
+  "avg_precision": 0.9394315541717102
+ },
+ {
+  "bench": "iccad3",
+  "seed": 0,
+  "model": "logistic_regression",
+  "recall": 0.9612831858407079,
+  "false_alarm": 0.04901474111324542,
+  "avg_precision": 0.8589319832177651
+ },
+ {
+  "bench": "iccad3",
+  "seed": 0,
+  "model": "cnn_plain",
+  "recall": 0.9867256637168141,
+  "false_alarm": 0.08067683940172231,
+  "avg_precision": 0.821627294186792
+ },
+ {
+  "bench": "iccad3",
+  "seed": 0,
+  "model": "cnn_weighted",
+  "recall": 0.9872787610619469,
+  "false_alarm": 0.08527399477694084,
+  "avg_precision": 0.7561213554273135
+ },
+ {
+  "bench": "iccad3",
+  "seed": 0,
+  "model": "cnn_weighted_aug",
+  "recall": 0.980641592920354,
+  "false_alarm": 0.03811538212505126,
+  "avg_precision": 0.9347834365566646
+ },
+ {
+  "bench": "iccad3",
+  "seed": 1,
+  "model": "logistic_regression",
+  "recall": 0.9767699115044248,
+  "false_alarm": 0.09811581378283298,
+  "avg_precision": 0.8527840778778683
+ },
+ {
+  "bench": "iccad3",
+  "seed": 1,
+  "model": "cnn_plain",
+  "recall": 0.9817477876106194,
+  "false_alarm": 0.06069108410851877,
+  "avg_precision": 0.8259926533198221
+ },
+ {
+  "bench": "iccad3",
+  "seed": 1,
+  "model": "cnn_weighted",
+  "recall": 0.9811946902654868,
+  "false_alarm": 0.05488528694451039,
+  "avg_precision": 0.8014177060403858
+ },
+ {
+  "bench": "iccad3",
+  "seed": 1,
+  "model": "cnn_weighted_aug",
+  "recall": 0.9823008849557522,
+  "false_alarm": 0.047827682213541105,
+  "avg_precision": 0.9170505711258051
+ },
+ {
+  "bench": "iccad3",
+  "seed": 2,
+  "model": "logistic_regression",
+  "recall": 0.9767699115044248,
+  "false_alarm": 0.11747566529255606,
+  "avg_precision": 0.8392324316546689
+ },
+ {
+  "bench": "iccad3",
+  "seed": 2,
+  "model": "cnn_plain",
+  "recall": 0.9795353982300885,
+  "false_alarm": 0.04269095461118425,
+  "avg_precision": 0.842137391451086
+ },
+ {
+  "bench": "iccad3",
+  "seed": 2,
+  "model": "cnn_weighted",
+  "recall": 0.9834070796460177,
+  "false_alarm": 0.06843934129022511,
+  "avg_precision": 0.8343508914346385
+ },
+ {
+  "bench": "iccad3",
+  "seed": 2,
+  "model": "cnn_weighted_aug",
+  "recall": 0.9795353982300885,
+  "false_alarm": 0.04882049511147562,
+  "avg_precision": 0.9190876254212497
+ }
+]

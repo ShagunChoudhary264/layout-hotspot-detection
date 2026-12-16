@@ -1,0 +1,34 @@
+iccad2 seed 0 logistic_regression  recall 0.924  false alarms 0.004  AP 0.918
+iccad2 seed 0 cnn_plain            recall 0.978  false alarms 0.011  AP 0.932
+iccad2 seed 0 cnn_weighted         recall 0.976  false alarms 0.009  AP 0.937
+iccad2 seed 0 cnn_weighted_aug     recall 0.976  false alarms 0.004  AP 0.916
+iccad2 seed 1 logistic_regression  recall 0.974  false alarms 0.020  AP 0.907
+iccad2 seed 1 cnn_plain            recall 0.964  false alarms 0.009  AP 0.908
+iccad2 seed 1 cnn_weighted         recall 0.940  false alarms 0.005  AP 0.927
+iccad2 seed 1 cnn_weighted_aug     recall 0.988  false alarms 0.008  AP 0.907
+iccad2 seed 2 logistic_regression  recall 0.978  false alarms 0.017  AP 0.917
+iccad2 seed 2 cnn_plain            recall 0.966  false alarms 0.008  AP 0.935
+iccad2 seed 2 cnn_weighted         recall 0.992  false alarms 0.046  AP 0.875
+iccad2 seed 2 cnn_weighted_aug     recall 0.990  false alarms 0.017  AP 0.939
+iccad3 seed 0 logistic_regression  recall 0.961  false alarms 0.049  AP 0.859
+iccad3 seed 0 cnn_plain            recall 0.987  false alarms 0.081  AP 0.822
+iccad3 seed 0 cnn_weighted         recall 0.987  false alarms 0.085  AP 0.756
+iccad3 seed 0 cnn_weighted_aug     recall 0.981  false alarms 0.038  AP 0.935
+iccad3 seed 1 logistic_regression  recall 0.977  false alarms 0.098  AP 0.853
+iccad3 seed 1 cnn_plain            recall 0.982  false alarms 0.061  AP 0.826
+iccad3 seed 1 cnn_weighted         recall 0.981  false alarms 0.055  AP 0.801
+iccad3 seed 1 cnn_weighted_aug     recall 0.982  false alarms 0.048  AP 0.917
+iccad3 seed 2 logistic_regression  recall 0.977  false alarms 0.117  AP 0.839
+iccad3 seed 2 cnn_plain            recall 0.980  false alarms 0.043  AP 0.842
+iccad3 seed 2 cnn_weighted         recall 0.983  false alarms 0.068  AP 0.834
+iccad3 seed 2 cnn_weighted_aug     recall 0.980  false alarms 0.049  AP 0.919
+
+mean over seeds
+iccad2 logistic_regression  recall 0.959+-0.025 false_alarm 0.014+-0.007 avg_precision 0.914+-0.005
+iccad2 cnn_plain            recall 0.969+-0.006 false_alarm 0.009+-0.001 avg_precision 0.925+-0.012
+iccad2 cnn_weighted         recall 0.969+-0.022 false_alarm 0.020+-0.018 avg_precision 0.913+-0.027
+iccad2 cnn_weighted_aug     recall 0.985+-0.006 false_alarm 0.009+-0.005 avg_precision 0.921+-0.014
+iccad3 logistic_regression  recall 0.972+-0.007 false_alarm 0.088+-0.029 avg_precision 0.850+-0.008
+iccad3 cnn_plain            recall 0.983+-0.003 false_alarm 0.061+-0.016 avg_precision 0.830+-0.009
+iccad3 cnn_weighted         recall 0.984+-0.003 false_alarm 0.070+-0.012 avg_precision 0.797+-0.032
+iccad3 cnn_weighted_aug     recall 0.981+-0.001 false_alarm 0.045+-0.005 avg_precision 0.924+-0.008
